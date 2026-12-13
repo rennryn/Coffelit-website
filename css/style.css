@@ -28,7 +28,7 @@
     align-items:center;
 }
 
-.flw {
+.flws {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -142,7 +142,7 @@
     cursor:pointer;
     border: 8px solid;
     border-radius: 20px;
-    color: bisque;
+    color: #AB6E54;
     margin-top:10px;
     padding:6px;
 }
@@ -222,7 +222,7 @@
     font-size: 20px;
     font-weight: bold;
     color:white;
-    background-color: bisque;
+    background-color: #A67C63;
     border: 0px;
     border-radius: 20px;
     cursor: pointer;
@@ -230,7 +230,7 @@
 }
 
 .send:hover{
-    background-color:beige;
+    background-color:#8B6550;
 }
 
 .send:active{
@@ -273,7 +273,7 @@
     align-items:center;
 }
 
-.flw {
+.flws {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -380,7 +380,7 @@
     cursor:pointer;
     border: 8px solid;
     border-radius: 20px;
-    color: bisque;
+    color: #AB6E54;
     margin-top:10px;
     padding:6px;
 }
